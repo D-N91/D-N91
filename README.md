@@ -4,11 +4,11 @@ By day I work in quality management, so maybe it's no surprise that I wanted to 
 
 My goal is simple: help the community go from "it just works" to "it stays healthy".
 
-### My main project: HAGHS <img height="30" align="absmiddle" alt="HAGHS icon" src="https://github.com/user-attachments/assets/e2c45491-991f-432d-87f7-0e98081bae92" />
+### My main project: HAGHS <a href="https://github.com/HA-Pulse/home-assistant-global-health-score"><img height="30" align="absmiddle" alt="HAGHS icon" src="https://github.com/user-attachments/assets/e2c45491-991f-432d-87f7-0e98081bae92" /></a>
 
 HAGHS gives your Home Assistant instance a health score from 0 to 100. It looks at hardware load and at things that quietly pile up over time, like unavailable entities, pending updates, a growing database or open repairs. It runs fully local and tells you what to fix first.
 
-[![GitHub Release](https://img.shields.io/github/v/release/HA-Pulse/home-assistant-global-health-score?style=for-the-badge&color=10B981&label=HAGHS)](https://github.com/HA-Pulse/home-assistant-global-health-score/releases)
+[![GitHub Release](https://img.shields.io/github/v/release/HA-Pulse/home-assistant-global-health-score?style=for-the-badge&color=10B981&label=HAGHS)](https://github.com/HA-Pulse/home-assistant-global-health-score)
 [![Installs (opt-in analytics)](https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=Installs%20%28opt-in%20analytics%29&suffix=%2B&cacheSeconds=15600&style=for-the-badge&url=https://analytics.home-assistant.io/custom_integrations.json&query=$.haghs.total)](https://github.com/HA-Pulse/home-assistant-global-health-score/blob/main/docs/faq.md#how-many-people-use-haghs)
 
 - Get it: from the Marketplace or HACS, the [setup guide](https://github.com/HA-Pulse/home-assistant-global-health-score/blob/main/README.md#2-installation--setup) takes a few minutes
